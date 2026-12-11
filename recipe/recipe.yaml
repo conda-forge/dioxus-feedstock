@@ -1,5 +1,5 @@
 context:
-  version: "0.7.11"
+  version: "0.7.12"
 
 package:
   name: dioxus
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/DioxusLabs/dioxus/archive/v${{ version }}.tar.gz
-  sha256: 4b08ebcddf984157af57e508300dc1920451841f366cf6b46b83fe395e7ede81
+  sha256: c0b9dd18a53451595ee1ceba5fadf75c3f146e40978d82ffc79ae1c7db39a404
 
 build:
   number: 0
